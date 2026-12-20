@@ -5,4 +5,4 @@
 # (строка вида age1...). Приватный ключ (age-key.txt) НИКОГДА не коммить.
 creation_rules:
   - path_regex: helm/.*/secrets.*\.yaml$
-    age: age1ПЛЕЙСХОЛДЕР_ЗАМЕНИ_НА_СВОЙ_ПУБЛИЧНЫЙ_КЛЮЧ
+    age: age1jcj7vh6084ttmhmgkh6h7za80q46a3j4a8rdz5df6lxrc80v7dws9zmsgd
